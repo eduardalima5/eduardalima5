@@ -36,7 +36,7 @@ class eduardalima5:
     def contatos(self):
         return {
             "github": "github.com/eduardalima5",
-            "linkedin": "(https://www.linkedin.com/in/eduardamota05)",
+            "linkedin": "https://www.linkedin.com/in/eduardamota05",
             "email": "eduardalimamota25@gmail.com"
         }
 
