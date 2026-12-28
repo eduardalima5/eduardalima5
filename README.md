@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Eduarda — Desenvolvedora de Software, Back-end, Ciência de Dados e Inteligência Artificial" />
+<img src="./banner.png" width="100%" alt="Eduarda — Desenvolvedora de Software, Back-end, Ciência de Dados e Inteligência Artificial" />
 
 <br />
 
