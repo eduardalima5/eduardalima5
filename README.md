@@ -1,23 +1,21 @@
 
+<div align="center">
+
+</div>
 
 ```python
-class Eduarda:
+class eduardalima5:
     def __init__(self):
         self.nome = "Maria Eduarda Lima Mota"
         self.username = "eduardalima5"
         self.pronomes = "ela/dela"
         self.formacao = "Ciência da Computação - UFC"
-        self.area = [
+
+        self.areas = [
             "Desenvolvimento Back-end",
             "Ciência de Dados",
             "Inteligência Artificial"
         ]
-
-        self.sobre = """
-        Sou estudante de Ciência da Computação na UFC, com interesse em
-        desenvolvimento de software, especialmente back-end, além de projetos
-        em ciência de dados e inteligência artificial.
-        """
 
         self.experiencia = [
             "Desenvolvimento back-end com Java",
@@ -27,46 +25,42 @@ class Eduarda:
             "Projetos com Python e Machine Learning"
         ]
 
-        self.linguagens = [
-            "Java",
-            "Python",
-            "C++",
-            "Haskell",
-            "MATLAB"
-        ]
-
-        self.bibliotecas_frameworks = [
-            "Spring Boot",
-            "Hibernate",
-            "Pandas",
-            "NumPy",
-            "Scikit-learn",
-            "Streamlit"
-        ]
-
-        self.ferramentas = [
-            "Git",
-            "GitHub",
-            "PostgreSQL",
-            "Jupyter",
-            "VS Code"
-        ]
-
     @property
     def foco_atual(self):
         return [
-            "Aprimorar habilidades em desenvolvimento back-end",
-            "Construir projetos práticos com Java e Python",
-            "Explorar Machine Learning e análise de dados"
+            "Aprimoramento em desenvolvimento back-end",
+            "Construção de projetos com Java e Python",
+            "Aprendizado de máquina e análise de dados"
         ]
 
-    @property
-    def contato(self):
+    def contatos(self):
         return {
             "github": "github.com/eduardalima5",
-            "linkedin": "linkedin.com/in/SEU-LINKEDIN",
-            "email": "seuemail@exemplo.com"
+            "linkedin": "linkedin.com/in/SEU-USUARIO",
+            "email": "SEU-EMAIL"
         }
 
 
 me = Eduarda()
+```
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="42" title="Java" alt="Java" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="42" title="Python" alt="Python" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="42" title="C++" alt="C++" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="42" title="Haskell" alt="Haskell" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="42" title="MATLAB" alt="MATLAB" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="42" title="Spring Boot" alt="Spring Boot" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" height="42" title="Hibernate" alt="Hibernate" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="42" title="Pandas" alt="Pandas" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="42" title="NumPy" alt="NumPy" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="42" title="Scikit-learn" alt="Scikit-learn" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" height="42" title="Streamlit" alt="Streamlit" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="42" title="PostgreSQL" alt="PostgreSQL" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" title="Git" alt="Git" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="42" title="GitHub" alt="GitHub" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="42" title="VS Code" alt="VS Code" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="42" title="Jupyter" alt="Jupyter" />
+
+</div>
